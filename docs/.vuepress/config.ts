@@ -184,6 +184,7 @@ export default defineUserConfig({
         chartjs: true,      // 启用 chart.js
         echarts: true,      // 启用 ECharts
         mermaid: true,      // 启用 mermaid
+        markmap: true,      // 启用 markmap
         flowchart: true,    // 启用 flowchart
         plantuml: true,     // 启用 plantuml 语法
     //   image: {

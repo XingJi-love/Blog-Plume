@@ -108,7 +108,7 @@ H~2~O
 
 **demo wrapper：**
 
-::: demo-wrapper title="示例" no-padding height="200px"
+::: window title="示例" no-padding height="200px"
 <style scoped>
 .open-door {
   display: flex;
@@ -646,21 +646,33 @@ createApp(App).mount('#app')
 ### 字段容器 
 
 :::: field-group
-::: field name="theme" type="ThemeConfig" required default="{ base: '/' }"
+::: field theme
+@type ThemeConfig
+@required
+@default { base: '/' }
+
 主题配置
 :::
 
-::: field name="enabled" type="boolean" optional default="true"
+::: field enabled
+@type boolean
+@default true
+
 是否启用
 :::
 
-::: field name="callback" type="(...args: any[]) => void" optional default="() => {}"
-<Badge type="tip" text="v1.0.0 新增"  />
-回调函数
+::: field callback
+@type (...args: any[]) => void
+@default () => {}
+@description 回调函数
+<Badge type="tip" text="v1.0.0 新增" />
 :::
 
-::: field name="other" type="string" deprecated
-<Badge type="danger" text="v0.9.0 弃用"  />
+::: field other
+@type string
+@deprecated v0.9.0
+
+<Badge type="danger" text="v0.9.0 弃用" />
 已弃用属性
 :::
 ::::
@@ -842,17 +854,16 @@ https://github.com/pengzhanbo/vuepress-theme-plume
 :::
 
 ### 示例容器
-::: demo-wrapper img no-padding
+::: window img no-padding
 ![hero](/bg-3.jpg)  
 :::
 
-::: demo-wrapper title="标题"
+::: window title="标题"
 ###三级标题
 
 这是示例容器中的内容。
 :::
 
-::: demo-wrapper
 <h1 class="your-demo-title">这是标题</h1>
 <p class="your-demo-paragraph">这是段落</p>
 

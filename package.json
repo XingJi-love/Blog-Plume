@@ -14,19 +14,16 @@
     "vp-update": "pnpm dlx vp-update"
   },
   "devDependencies": {
-    "@vuepress/bundler-vite": "2.0.0-rc.32",
+    "@vuepress/bundler-vite": "2.0.0-rc.33",
     "cross-env": "^10.1.0",
     "http-server": "^14.1.1",
     "twikoo": "^2.0.17",
     "typescript": "^5.9.3",
     "vue": "^3.5.46",
-    "vuepress": "2.0.0-rc.32",
-    "vuepress-theme-plume": "1.0.0-rc.219"
+    "vuepress": "2.0.0-rc.33",
+    "vuepress-theme-plume": "1.0.0-rc.220"
   },
   "pnpm": {
-    "overrides": {
-      "@vuepress-plume/plugin-fonts": "1.0.0-rc.218"
-    },
     "onlyBuiltDependencies": [
       "@parcel/watcher",
       "esbuild"
@@ -42,8 +39,8 @@
     "artplayer": "^5.4.0",
     "chart.js": "^4.6.1",
     "echarts": "^6.1.0",
-    "flowchart.ts": "^3.0.1",
-    "mermaid": "^11.17.2",
-    "swiper": "^12.2.0"
+    "flowchart.ts": "^4.0.0",
+    "mermaid": "^12.4.0",
+    "swiper": "^14.5.0"
   }
 }
