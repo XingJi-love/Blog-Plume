@@ -17,7 +17,7 @@
     "@vuepress/bundler-vite": "2.0.0-rc.33",
     "cross-env": "^10.1.0",
     "http-server": "^14.1.1",
-    "twikoo": "^2.0.18",
+    "twikoo": "^2.0.19",
     "typescript": "^5.9.3",
     "vue": "^3.5.46",
     "vuepress": "2.0.0-rc.33",
