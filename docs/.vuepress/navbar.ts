@@ -13,6 +13,7 @@ export default defineNavbarConfig([
   { text: '归档', link: '/blog/archives/', icon: 'lucide:archive' },
   { text: '友链', link: '/friends/', icon: 'solar:accessibility-bold-duotone' },
   /*{ text: '足迹', link: '/foot/', icon: 'material-symbols:barefoot'},*/
+  { text: '留言', link: '/messageboard/', icon: 'mdi:comment-text-outline' },
   { text: '关于', link: '/about/', icon: 'fa:child' },
   {
     text: '笔记',
